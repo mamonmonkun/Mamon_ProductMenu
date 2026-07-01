@@ -1,0 +1,14 @@
+.page-shell {
+	width: 100%;
+	max-width: 1280px;
+	margin: 0 auto;
+	min-height: 100dvh;
+	padding: var(--space-4) var(--space-4) var(--space-6);
+	box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+	.page-shell {
+		padding: var(--space-3) var(--space-3) var(--space-5);
+	}
+}

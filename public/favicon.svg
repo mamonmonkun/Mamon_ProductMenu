@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" role="img" aria-label="Mamon Sari-Sari Store mascot logo">
+  <title>Mamon Sari-Sari Store mascot</title>
+  <desc>A cute smiling mamon (Filipino chiffon cupcake) mascot in a striped paper wrapper, holding a tiny shopping basket.</desc>
+
+  <defs>
+    <linearGradient id="domeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3c778"/>
+      <stop offset="100%" stop-color="#dba14d"/>
+    </linearGradient>
+    <linearGradient id="wrapperGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff7ec"/>
+      <stop offset="100%" stop-color="#fbe9cf"/>
+    </linearGradient>
+    <radialGradient id="cheekGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f8879a"/>
+      <stop offset="100%" stop-color="#f8879a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="160" cy="318" rx="86" ry="12" fill="#dc2626" opacity="0.08"/>
+
+  <path d="M62,196
+           L76,178 L90,196
+           L104,178 L118,196
+           L132,178 L146,196
+           L160,178 L174,196
+           L188,178 L202,196
+           L216,178 L230,196
+           L244,178 L258,196
+           C256,232 250,266 232,292
+           C222,306 208,312 194,312
+           L126,312
+           C112,312 98,306 88,292
+           C70,266 64,232 62,196 Z"
+        fill="url(#wrapperGrad)" stroke="#e8c69a" stroke-width="1.5"/>
+
+  <path d="M76,196 L90,290 L88,292 C83,285 78,272 74,254 L62,196 Z" fill="#dc2626"/>
+  <path d="M104,196 L114,300 L112,301 C107,295 102,280 98,258 L90,196 Z" fill="#dc2626"/>
+  <path d="M132,196 L138,308 L136,308.5 C131,304 127,288 124,262 L118,196 Z" fill="#dc2626"/>
+  <path d="M188,196 L182,308 L184,308.5 C189,304 193,288 196,262 L202,196 Z" fill="#dc2626"/>
+  <path d="M216,196 L206,300 L208,301 C213,295 218,280 222,258 L230,196 Z" fill="#dc2626"/>
+  <path d="M244,196 L230,290 L232,292 C237,285 242,272 246,254 L258,196 Z" fill="#dc2626"/>
+
+  <g>
+    <ellipse cx="160" cy="152" rx="98" ry="76" fill="url(#domeGrad)"/>
+    <circle cx="92" cy="168" r="48" fill="url(#domeGrad)"/>
+    <circle cx="228" cy="168" r="48" fill="url(#domeGrad)"/>
+    <circle cx="118" cy="102" r="40" fill="url(#domeGrad)"/>
+    <circle cx="202" cy="102" r="40" fill="url(#domeGrad)"/>
+    <circle cx="160" cy="82" r="42" fill="url(#domeGrad)"/>
+  </g>
+
+  <path d="M110,90 C122,110 118,130 128,150" fill="none" stroke="#c47f2f" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M160,70 C168,92 158,112 168,136" fill="none" stroke="#c47f2f" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M210,90 C198,110 204,130 194,150" fill="none" stroke="#c47f2f" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+
+  <ellipse cx="106" cy="118" rx="16" ry="10" fill="#ffffff" opacity="0.35"/>
+  <ellipse cx="205" cy="120" rx="14" ry="8" fill="#ffffff" opacity="0.3"/>
+
+  <ellipse cx="112" cy="205" rx="17" ry="12" fill="url(#cheekGrad)"/>
+  <ellipse cx="208" cy="205" rx="17" ry="12" fill="url(#cheekGrad)"/>
+
+  <g fill="#3a2416">
+    <circle cx="134" cy="188" r="8"/>
+    <circle cx="186" cy="188" r="8"/>
+  </g>
+  <circle cx="137" cy="185" r="2.4" fill="#ffffff"/>
+  <circle cx="189" cy="185" r="2.4" fill="#ffffff"/>
+
+  <path d="M138,206 C148,216 172,216 182,206" fill="none" stroke="#3a2416" stroke-width="3" stroke-linecap="round"/>
+
+  <g>
+    <path d="M104,222 C86,222 74,236 76,254 C90,250 96,238 104,222 Z" fill="url(#domeGrad)"/>
+    <path d="M216,222 C234,222 246,236 244,254 C230,250 224,238 216,222 Z" fill="url(#domeGrad)"/>
+  </g>
+
+  <g transform="translate(64,246) rotate(-18)">
+    <path d="M0,10 C0,2 8,-4 16,-4 C24,-4 32,2 32,10 L30,26 C30,30 26,32 22,32 L10,32 C6,32 2,30 2,26 Z" fill="#a16207"/>
+    <path d="M4,10 C4,4 10,0 16,0 C22,0 28,4 28,10" fill="none" stroke="#7a4a08" stroke-width="2.5"/>
+    <line x1="6" y1="16" x2="26" y2="16" stroke="#7a4a08" stroke-width="1.5"/>
+    <line x1="6" y1="23" x2="26" y2="23" stroke="#7a4a08" stroke-width="1.5"/>
+  </g>
+
+  <path d="M120,60 C132,42 188,42 200,60" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="120" cy="60" r="5" fill="#dc2626"/>
+  <circle cx="160" cy="46" r="5" fill="#dc2626"/>
+  <circle cx="200" cy="60" r="5" fill="#dc2626"/>
+</svg>
